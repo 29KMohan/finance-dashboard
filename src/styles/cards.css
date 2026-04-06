@@ -1,0 +1,34 @@
+.card {
+  padding: 20px;
+  border-radius: 14px;
+  background: #ffffff;
+  transition: 0.3s;
+}
+
+.dark .card {
+  background: #1e293b;
+}
+
+.card h3 {
+  color: #64748b;
+}
+
+.card h2 {
+  margin-top: 8px;
+}
+
+.positive {
+  color: #22c55e;
+}
+
+.negative {
+  color: #ef4444;
+}
+
+.loss {
+  color: #ef4444;
+}
+
+.profit {
+  color: #22c55e;
+}
